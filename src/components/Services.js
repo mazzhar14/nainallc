@@ -38,13 +38,5 @@ const containerStyle = {
   gap: "30px"
 };
 
-const cardStyle = {
-  background: "#fff",
-  padding: "30px",
-  borderRadius: "10px",
-  boxShadow: "0 5px 15px rgba(0,0,0,0.1)",
-  transition: "transform 0.3s ease",
-  cursor: "pointer"
-};
 
 export default Services;
